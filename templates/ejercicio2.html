@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio 2 - Comparar Nombres</title>
+    <link rel="stylesheet" type="text/css"
+          href="{{ url_for('static',
+                   filename='css/estilos.css') }}">
+</head>
+<body>
+    <div class="contenedor">
+        <h1>Ejercicio 2</h1>
+        <h2>Comparar Nombres</h2>
+        <form method="POST" action="/ejercicio2">
+            <div class="campo">
+                <label for="nombre1">Nombre 1:</label>
+                <input type="text" id="nombre1"
+                       name="nombre1" required>
+            </div>
+            <div class="campo">
+                <label for="nombre2">Nombre 2:</label>
+                <input type="text" id="nombre2"
+                       name="nombre2" required>
+            </div>
+            <div class="campo">
+                <label for="nombre3">Nombre 3:</label>
+                <input type="text" id="nombre3"
+                       name="nombre3" required>
+            </div>
+            <button type="submit"
+                    class="boton boton-enviar">Enviar</button>
+        </form>
+        <a href="/" class="enlace-volver">
+            Volver al Menú</a>
+    </div>
+</body>
+</html>

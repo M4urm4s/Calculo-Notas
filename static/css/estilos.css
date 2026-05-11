@@ -1,0 +1,129 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+ 
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f2f5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+ 
+.contenedor {
+    background-color: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    padding: 40px;
+    max-width: 500px;
+    width: 100%;
+    text-align: center;
+}
+ 
+h1 {
+    color: #2c3e50;
+    margin-bottom: 10px;
+    font-size: 28px;
+}
+ 
+h2 {
+    color: #7f8c8d;
+    margin-bottom: 25px;
+    font-size: 18px;
+    font-weight: normal;
+}
+ 
+p {
+    color: #555555;
+    margin-bottom: 15px;
+    font-size: 16px;
+}
+ 
+.botones-menu {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 20px;
+}
+ 
+.boton {
+    display: inline-block;
+    padding: 14px 30px;
+    font-size: 16px;
+    font-weight: bold;
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+ 
+.boton-ej1 { background-color: #3498db; }
+.boton-ej1:hover { background-color: #2980b9; }
+.boton-ej2 { background-color: #2ecc71; }
+.boton-ej2:hover { background-color: #27ae60; }
+.boton-enviar { background-color: #e67e22; width: 100%; margin-top: 10px; }
+.boton-enviar:hover { background-color: #d35400; }
+ 
+.campo {
+    margin-bottom: 15px;
+    text-align: left;
+}
+ 
+.campo label {
+    display: block;
+    margin-bottom: 5px;
+    color: #2c3e50;
+    font-weight: bold;
+    font-size: 14px;
+}
+ 
+.campo input {
+    width: 100%;
+    padding: 10px;
+    border: 2px solid #dcdde1;
+    border-radius: 6px;
+    font-size: 14px;
+    transition: border-color 0.3s;
+}
+ 
+.campo input:focus {
+    border-color: #3498db;
+    outline: none;
+}
+ 
+.resultado {
+    background-color: #f8f9fa;
+    border-radius: 8px;
+    padding: 20px;
+    margin: 20px 0;
+    text-align: left;
+}
+ 
+.aprobado {
+    background-color: #d4edda;
+    color: #155724;
+}
+ 
+.reprobado {
+    background-color: #f8d7da;
+    color: #721c24;
+}
+ 
+.enlace-volver {
+    display: inline-block;
+    margin-top: 15px;
+    margin-right: 10px;
+    color: #3498db;
+    text-decoration: none;
+    font-size: 14px;
+}
+ 
+.enlace-volver:hover {
+    text-decoration: underline;
+}

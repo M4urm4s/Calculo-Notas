@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+    <title>Resultado - Ejercicio 1</title>
+    <link rel="stylesheet" type="text/css"
+          href="{{ url_for('static',
+                   filename='css/estilos.css') }}">
+</head>
+<body>
+    <div class="contenedor">
+        <h1>Resultado Ejercicio 1</h1>
+        <div class="resultado">
+            <p><strong>Nota 1:</strong> {{ nota1 }}</p>
+            <p><strong>Nota 2:</strong> {{ nota2 }}</p>
+            <p><strong>Nota 3:</strong> {{ nota3 }}</p>
+            <p><strong>Asistencia:</strong>
+               {{ asistencia }}%</p>
+            <hr>
+            <p class="promedio">
+                <strong>Promedio:</strong> {{ promedio }}</p>
+            <p class="estado {{ 'aprobado'
+               if estado == 'Aprobado'
+               else 'reprobado' }}">
+                <strong>Estado:</strong> {{ estado }}
+            </p>
+        </div>
+        <a href="/ejercicio1"
+           class="enlace-volver">Volver al Ejercicio 1</a>
+        <a href="/"
+           class="enlace-volver">Volver al Menú</a>
+    </div>
+</body>
+</html>
